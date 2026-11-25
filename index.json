@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-25T08:10:14.875Z",
-  "total": 11,
+  "generatedAt": "2026-11-25T09:54:08.554Z",
+  "total": 12,
   "stats": {
-    "easy": 7,
+    "easy": 8,
     "medium": 3,
     "hard": 1
   },
@@ -14,6 +14,14 @@
         2,
         21,
         206
+      ]
+    },
+    {
+      "name": "哈希表",
+      "count": 2,
+      "problems": [
+        1,
+        169
       ]
     },
     {
@@ -29,13 +37,6 @@
       "count": 1,
       "problems": [
         70
-      ]
-    },
-    {
-      "name": "哈希表",
-      "count": 1,
-      "problems": [
-        1
       ]
     },
     {
@@ -200,6 +201,19 @@
           "date": "2026-11-25",
           "juejin": "",
           "file": "top-100/136-single-number.md"
+        },
+        {
+          "id": 169,
+          "title": "多数元素",
+          "difficulty": "easy",
+          "category": "哈希表",
+          "tags": [
+            "哈希表",
+            "摩尔投票法"
+          ],
+          "date": "2026-11-25",
+          "juejin": "",
+          "file": "top-100/169-majority-element.md"
         },
         {
           "id": 206,
