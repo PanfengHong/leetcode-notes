@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-25T09:54:08.554Z",
-  "total": 12,
+  "generatedAt": "2026-11-27T06:38:06.567Z",
+  "total": 13,
   "stats": {
-    "easy": 8,
+    "easy": 9,
     "medium": 3,
     "hard": 1
   },
@@ -17,19 +17,20 @@
       ]
     },
     {
+      "name": "双指针",
+      "count": 3,
+      "problems": [
+        15,
+        42,
+        283
+      ]
+    },
+    {
       "name": "哈希表",
       "count": 2,
       "problems": [
         1,
         169
-      ]
-    },
-    {
-      "name": "双指针",
-      "count": 2,
-      "problems": [
-        15,
-        42
       ]
     },
     {
@@ -227,6 +228,18 @@
           "date": "2026-11-15",
           "juejin": "",
           "file": "top-100/206-reverse-linked-list.md"
+        },
+        {
+          "id": 283,
+          "title": "移动零",
+          "difficulty": "easy",
+          "category": "双指针",
+          "tags": [
+            "双指针"
+          ],
+          "date": "2026-11-27",
+          "juejin": "",
+          "file": "top-100/283-move-zeroes.md"
         }
       ]
     }
