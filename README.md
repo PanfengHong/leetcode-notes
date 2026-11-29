@@ -37,7 +37,7 @@ node scripts/build-index.js
 ```
 
 <!-- INDEX:START -->
-> 已完成 **13** 题：🟢 简单 9 · 🟡 中等 3 · 🔴 困难 1
+> 已完成 **14** 题：🟢 简单 9 · 🟡 中等 4 · 🔴 困难 1
 
 ## top-100
 
@@ -50,6 +50,7 @@ node scripts/build-index.js
 | 20 | [有效的括号](top-100/020-valid-parentheses.md) | 🟢 简单 | 栈 | 字符串 / 栈 | 2026-11-14 | - |
 | 21 | [合并两个有序链表](top-100/021-merge-two-sorted-lists.md) | 🟢 简单 | 链表 | 链表 | 2026-11-18 | - |
 | 42 | [接雨水](top-100/042-trapping-rain-water.md) | 🔴 困难 | 双指针 | 数组 / 双指针 / 单调栈 | 2026-11-14 | - |
+| 56 | [合并区间](top-100/56-merge-intervals.md) | 🟡 中等 | 数组 | 排序 / 数组 | 2026-11-29 | - |
 | 70 | [爬楼梯](top-100/070-climbing-stairs.md) | 🟢 简单 | 动态规划 | 数学 / 动态规划 | 2026-11-18 | - |
 | 121 | [买卖股票的最佳时机](top-100/121-best-time-to-buy-and-sell-stock.md) | 🟢 简单 | 贪心 | 贪心 | 2026-11-19 | - |
 | 136 | [只出现一次的数字](top-100/136-single-number.md) | 🟢 简单 | 位运算 | 位运算 | 2026-11-25 | - |
