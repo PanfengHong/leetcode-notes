@@ -37,7 +37,7 @@ node scripts/build-index.js
 ```
 
 <!-- INDEX:START -->
-> 已完成 **14** 题：🟢 简单 9 · 🟡 中等 4 · 🔴 困难 1
+> 已完成 **15** 题：🟢 简单 9 · 🟡 中等 5 · 🔴 困难 1
 
 ## top-100
 
@@ -55,6 +55,7 @@ node scripts/build-index.js
 | 121 | [买卖股票的最佳时机](top-100/121-best-time-to-buy-and-sell-stock.md) | 🟢 简单 | 贪心 | 贪心 | 2026-11-19 | - |
 | 136 | [只出现一次的数字](top-100/136-single-number.md) | 🟢 简单 | 位运算 | 位运算 | 2026-11-25 | - |
 | 169 | [多数元素](top-100/169-majority-element.md) | 🟢 简单 | 哈希表 | 哈希表 / 摩尔投票法 | 2026-11-25 | - |
+| 198 | [打家劫舍](top-100/198-house-robber.md) | 🟡 中等 | 动态规划 | 动态规划 | 2026-11-29 | - |
 | 206 | [反转链表](top-100/206-reverse-linked-list.md) | 🟢 简单 | 链表 | 链表 / 递归 | 2026-11-15 | - |
 | 283 | [移动零](top-100/283-move-zeroes.md) | 🟢 简单 | 双指针 | 双指针 | 2026-11-27 | - |
 <!-- INDEX:END -->

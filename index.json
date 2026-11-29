@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T04:48:27.752Z",
-  "total": 14,
+  "generatedAt": "2026-11-29T09:44:48.216Z",
+  "total": 15,
   "stats": {
     "easy": 9,
-    "medium": 4,
+    "medium": 5,
     "hard": 1
   },
   "topics": [
@@ -26,18 +26,19 @@
       ]
     },
     {
+      "name": "动态规划",
+      "count": 2,
+      "problems": [
+        70,
+        198
+      ]
+    },
+    {
       "name": "哈希表",
       "count": 2,
       "problems": [
         1,
         169
-      ]
-    },
-    {
-      "name": "动态规划",
-      "count": 1,
-      "problems": [
-        70
       ]
     },
     {
@@ -235,6 +236,18 @@
           "date": "2026-11-25",
           "juejin": "",
           "file": "top-100/169-majority-element.md"
+        },
+        {
+          "id": 198,
+          "title": "打家劫舍",
+          "difficulty": "medium",
+          "category": "动态规划",
+          "tags": [
+            "动态规划"
+          ],
+          "date": "2026-11-29",
+          "juejin": "",
+          "file": "top-100/198-house-robber.md"
         },
         {
           "id": 206,
